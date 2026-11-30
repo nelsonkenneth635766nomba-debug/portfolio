@@ -11,7 +11,7 @@ const intro = () => {
                 <span className="hello">Hello</span>
                 <span className="introText">I'm <span className="introName">Smith</span> <br />Website Designer</span>
                 <p className="introPara">I am a a skilled web designer with experience in creating visually appealing and user friendly websites</p>
-                <Link><button className="btn"><img src={btnImg} alt="Hire Me"/>Hire Me</button></Link>
+                <Link><button className="btn"><img src={btnImg} alt="Hire" className='btnImg'/>Hire Me</button></Link>
             </div>
             <img src={bg} alt="Profile" className="bg" />
         </section>
